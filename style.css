@@ -1,0 +1,144 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    font-family: "Roboto", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: weight;
+    font-variation-settings: "wdth" 100;
+}
+
+:root{
+  --warna-button-dan-login: #596D48;
+  --warna-background-input: #E5E7EB;
+  --warna-input-user-invalid: rgb(216, 24, 24);
+  --warna-input-active: rgb(24, 24, 212);
+}
+
+#container{
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+}
+
+img{
+  width: 100px;
+  height: 100px;
+}
+
+@font-face {
+  font-family: 'Norse';
+  src: url('/Fonts/Norse.otf') format('opentype');
+  font-weight: normal;
+  font-style: normal;
+
+}
+
+.heading h3{
+  color: white;
+  font-family: 'Norse', sans-serif;
+  font-weight: normal;
+  font-style: normal;
+}
+
+.img-head{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: rgb(0, 0, 0, 0.2);
+  margin-top: 10em;
+}
+
+footer, footer a{
+  text-align: center;
+  color: white;
+  margin-top: 28em;
+  font-size: small;
+}
+
+
+.heading{
+  background-image: url(https://images.unsplash.com/photo-1585202900225-6d3ac20a6962?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D);
+  height: 100vh;
+  background-size: cover;
+  background-repeat: no-repeat;
+  
+}
+
+.input-card{
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  grid-template-rows: repeat(3, 1fr);
+  gap: 20px 50px;
+}
+
+.input{
+  display: flex;
+  flex-direction: column;
+  font-weight:normal;
+}
+
+.deskripsi{
+  background-color: #E5E7EB;
+  padding: 80px 40px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.deskripsi p{
+  width: 35em;
+  font-weight: 500;
+}
+
+.main-form{
+  display: grid;
+  grid-template-rows: repeat(3, 1fr);
+  width: auto;
+  max-height: 100vh;
+}
+
+#form{
+  background-color: white;
+  padding: 20px 40px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+input{
+  border: 1px solid var(--warna-background-input);
+  padding: 5px 10px;
+}
+
+input:focus{
+  border: 1px solid var(--warna-input-active);
+  outline: none;
+}
+
+input.touched:invalid{
+  border: 1px solid var(--warna-input-user-invalid);
+}
+
+.footer{
+  background-color: #E5E7EB;
+  padding: 20px 40px;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  align-items: baseline;
+}
+
+.footer button{
+  background-color: var(--warna-button-dan-login);
+  border: none;
+  border-radius: 8px;
+  padding: 10px 40px;
+  color: white;
+  font-weight: bold;
+}
+
+.footer a {
+  color: var(--warna-button-dan-login);
+  text-decoration: none;
+  font-weight: bold;
+}
